@@ -1,0 +1,2680 @@
+cache:
+  cache:
+    cache:
+      cache: &id001
+        price_update_interval_sec: 5
+      exchange: &id002
+        default: bybit
+        supported:
+        - bybit
+        - mexc
+      gui: &id003
+        theme: dark
+        update_interval_ms: 1000
+        window_size:
+        - 1200
+        - 800
+      logging: &id004
+        backup_count: 5
+        level: INFO
+        log_path: data/logs/bot.log
+        log_to_file: true
+        max_file_size_mb: 10
+      telegram: &id005
+        bot_token: ''
+        chat_id: ''
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  exchange:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  gui:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  logging:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  price_update_interval_sec: 50
+  telegram:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+exchange:
+  cache:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  default: mexc
+  exchange:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  gui:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  logging:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  telegram:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+gui:
+  cache:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  exchange:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  gui:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  logging:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  telegram:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  theme: dark
+logging:
+  backup_count: 20
+  cache:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  exchange:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  gui:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  level: INFO
+  logging:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+  max_file_size_mb: 20
+  telegram:
+    cache:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    exchange:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    gui:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    logging:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+    telegram:
+      cache:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      exchange:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      gui:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      logging:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+      telegram:
+        cache: *id001
+        exchange: *id002
+        gui: *id003
+        logging: *id004
+        telegram: *id005
+telegram:
+  bot_token: ''
+  cache:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  chat_id: ''
+  exchange:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  gui:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  logging:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+  telegram:
+    cache:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    exchange:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    gui:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    logging:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005
+    telegram:
+      cache: *id001
+      exchange: *id002
+      gui: *id003
+      logging: *id004
+      telegram: *id005

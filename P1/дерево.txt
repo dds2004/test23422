@@ -1,0 +1,52 @@
+bybit-mexc-grid-bot/
+├── app.py                      # Точка входа
+├── config/
+│   └── app_config.yaml         # Конфигурация приложения
+├── core/
+│   ├── __init__.py
+│   ├── event_bus.py            # Шина событий (потокобезопасная)
+│   ├── constants.py            # Константы
+│   └── exceptions.py           # Исключения
+├── infrastructure/
+│   ├── __init__.py
+│   ├── exchange_client.py      # УНИФИЦИРОВАННЫЙ клиент (Bybit + MEXC)
+│   └── rate_limiter.py         # Ограничитель запросов
+├── models/
+│   ├── __init__.py
+│   └── pair.py                 # PairConfig, GridLevel, PairStatus
+├── services/
+│   ├── __init__.py
+│   ├── pair_manager.py         # Управление парами (SQLite)
+│   ├── trading_service.py      # Торговый сервис (ИСПРАВЛЕН)
+│   ├── market_service.py       # Рыночные данные
+│   ├── backtester.py           # Бэктестер
+│   ├── data_fetcher.py         # Загрузка исторических данных
+│   └── risk_manager.py         # Риск-менеджер
+├── strategies/
+│   ├── __init__.py
+│   ├── base.py                 # Базовый класс стратегии
+│   └── grid_strategy.py        # Grid-стратегия (ИСПРАВЛЕНА)
+├── gui/
+│   ├── __init__.py
+│   ├── main_window.py          # Главное окно
+│   ├── controllers.py          # Контроллер (ИСПРАВЛЕН)
+│   ├── styles.py               # Темы оформления
+│   └── views/
+│       ├── __init__.py
+│       ├── pair_manager_view.py
+│       ├── backtest_view.py
+│       ├── dashboard.py
+│       ├── orders_view.py
+│       └── logs_view.py
+├── utils/
+│   ├── __init__.py
+│   ├── csv_parser.py
+│   └── validators.py
+├── data/                       # Создаётся автоматически
+│   ├── bot_state.db            # SQLite БД
+│   ├── csv_plans/              # CSV с уровнями
+│   └── historical/             # Кэш исторических данных
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── README.md

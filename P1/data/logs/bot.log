@@ -1,0 +1,25 @@
+2026-06-28 20:50:36 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 20:50:36 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 20:52:10 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 20:52:10 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 20:54:58 - services.notification_service - ERROR - Ошибка отправки уведомления: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot1567825145:AAFbzbIQrpNt5NUc4gIwKe21AhCb-QTF0Bo/sendMessage (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000193512A8DD0>, 'Connection to api.telegram.org timed out. (connect timeout=10)'))
+2026-06-28 20:56:33 - services.notification_service - ERROR - Ошибка отправки уведомления: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot1567825145:AAFbzbIQrpNt5NUc4gIwKe21AhCb-QTF0Bo/sendMessage (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000193512ABAD0>, 'Connection to api.telegram.org timed out. (connect timeout=10)'))
+2026-06-28 21:12:22 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 21:12:22 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 21:15:21 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 21:15:21 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 21:16:37 - services.notification_service - ERROR - Ошибка отправки уведомления: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot1567825145:AAFbzbIQrpNt5NUc4gIwKe21AhCb-QTF0Bo/sendMessage (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000021CB06A7350>, 'Connection to api.telegram.org timed out. (connect timeout=10)'))
+2026-06-28 21:32:24 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 21:32:24 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 21:35:15 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 21:35:15 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 21:36:30 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-06-28 21:36:30 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-06-28 21:37:09 - services.notification_service - ERROR - Таймаут при подключении к Telegram API (проверьте интернет и доступность api.telegram.org)
+2026-06-28 21:37:58 - services.notification_service - ERROR - Таймаут при подключении к Telegram API (проверьте интернет и доступность api.telegram.org)
+2026-07-02 00:41:59 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-07-02 00:41:59 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-07-13 12:46:58 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-07-13 12:46:58 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
+2026-08-23 14:50:11 - gui.controllers - WARNING - Нет ключей для bybit, клиент не создан
+2026-08-23 14:50:11 - gui.controllers - WARNING - Нет ключей для mexc, клиент не создан
