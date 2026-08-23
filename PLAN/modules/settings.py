@@ -1,1 +1,0 @@
-exchange: str = "bybit"

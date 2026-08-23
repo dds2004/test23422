@@ -1,1 +1,0 @@
-self.exchange_combo.addItems(["bybit", "binance", "mexc", "kraken", "okx"])
